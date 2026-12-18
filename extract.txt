@@ -1,0 +1,2 @@
+import urllib.request, json
+# Python script used to fetch chart, extract data points, format as JSON, and push to GitHub.
